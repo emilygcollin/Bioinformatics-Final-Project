@@ -1,4 +1,0 @@
-conda create -n pyani python=3.7
-conda activate pyani
-conda install -c bioconda "pyani=0.2.10"
-average_nucleotide_identity.py -i . -o ANI_output -m ANIm
