@@ -1,0 +1,2 @@
+conda create -n pyani python=3.7
+
