@@ -1,0 +1,1 @@
+for i in `cat SAMPLE_LIST`; do anvi-script-reformat-fasta ${i}.fa --simplify-names --seq-type NT --overwrite-input; done
