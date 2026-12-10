@@ -1,0 +1,2 @@
+create PANGENOME directory in 09_ANVIO
+ copy MAG into the PANGENOME folder with 2 reference genomes.
