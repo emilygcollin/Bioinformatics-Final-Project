@@ -1,6 +1,4 @@
-nano count_cogs.py
 
-#Inside Script:
 import pandas as pd
 
 infile = "SAMPLENAME_gene_calls.txt"     # <-- change to your file name
