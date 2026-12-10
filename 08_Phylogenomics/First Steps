@@ -1,0 +1,13 @@
+#Activate Conda Environment first: 
+conda activate gtotree
+
+
+# To Check number of representative genomes exist:
+
+gtt-get-accessions-from-GTDB -t <taxon_name> --GTDB-representatives-only --get-taxon-counts
+
+## Taxon_name should be the genus level taxonomic classification of the MAG of interest
+
+## After you see that you have enough representative genomes, run this:
+
+gtt-get-accessions-from-GTDB -t <taxon_name> --GTDB-representatives-only
