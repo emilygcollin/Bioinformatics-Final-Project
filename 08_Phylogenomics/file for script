@@ -1,0 +1,3 @@
+ls *.fa > fasta.txt
+
+#This is for GtoTree to run properly. Put it in the directory containing your MAG and all reference genomes. 
