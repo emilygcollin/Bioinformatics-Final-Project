@@ -1,0 +1,2 @@
+conda activate anvio-9
+pip install "numpy==1.24.1" --force-reinstall
