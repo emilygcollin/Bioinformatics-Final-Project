@@ -1,0 +1,4 @@
+# First
+conda activate anvio-9
+#second
+python count_cogs.py
